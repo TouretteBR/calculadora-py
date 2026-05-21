@@ -25,7 +25,7 @@ print(calc.divide(15, 3))   # 5.0
 - Adição
 - Subtração
 - Multiplicação
-- Divisão (com tratamento de divisão por sero)
+- Divisão (com tratamento de divisão por zero)
 
 ## Licença
 
